@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="-64 -64 128 128">
+  <defs>
+    <radialGradient id="light"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle r="64" fill="url(#light)"/>
+  <path d="M0-57 Q5-5 41 0 Q5 5 0 57 Q-5 5-41 0 Q-5-5 0-57" fill="#fff"/>
+</svg>

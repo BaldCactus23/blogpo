@@ -1,0 +1,23 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300">
+  <defs>
+    <linearGradient id="edge">
+      <stop stop-color="#dda0d9"/><stop offset=".08" stop-color="#ffd7eb"/>
+      <stop offset=".2" stop-color="#eab6e7"/><stop offset=".5" stop-color="#ffdef1"/>
+      <stop offset=".8" stop-color="#eebbe9"/><stop offset=".92" stop-color="#fff3ff"/>
+      <stop offset="1" stop-color="#d896cf"/>
+    </linearGradient>
+    <linearGradient id="top" x2="0" y2="1">
+      <stop stop-color="#fff6fb"/><stop offset="1" stop-color="#ffe2f2"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#8156b2" stop-opacity=".42"/><stop offset="1" stop-color="#8951bb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="540" cy="189" rx="539" ry="111" fill="url(#shadow)"/>
+  <path d="M56 126V176 A484 85 0 0 0 1024 176 V126Z" fill="url(#edge)" stroke="#fff4fc" stroke-width="5"/>
+  <path d="M56 161 A484 85 0 0 0 1024 161" stroke="#fff9ee" fill="none" stroke-width="4"/>
+  <ellipse cx="540" cy="126" rx="484" ry="85" fill="url(#top)" stroke="white" stroke-width="8"/>
+  <ellipse cx="540" cy="126" rx="448" ry="70" fill="none" stroke="#f7bad9" stroke-width="3"/>
+  <ellipse cx="540" cy="126" rx="430" ry="64" fill="none" stroke="#fff" stroke-width="5"/>
+  <path d="M540 201 C516 177 486 207 517 229 L540 247 563 229 C594 207 564 177 540 201Z" fill="#ff91c0" stroke="#fff" stroke-width="5"/>
+</svg>

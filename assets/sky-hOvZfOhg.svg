@@ -1,0 +1,122 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="sky" x2="0.12" y2="1">
+      <stop stop-color="#ffb5d8" stop-opacity=".85"/>
+      <stop offset=".23" stop-color="#ffe2f2" stop-opacity=".74"/>
+      <stop offset=".58" stop-color="#ffe7f5" stop-opacity=".69"/>
+      <stop offset=".85" stop-color="#d5c0fa" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#af9de4"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#fffaf5" stop-opacity=".85"/>
+      <stop offset=".72" stop-color="#fff4fa" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#fffaff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="white" stop-opacity=".87"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chiffon" x2=".35" y2="1">
+      <stop stop-color="#fff9fc" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#fff1f7" stop-opacity=".07"/>
+    </linearGradient>
+    <linearGradient id="cloud" x2="0" y2="1">
+      <stop stop-color="#fffafd"/>
+      <stop offset=".43" stop-color="#ffe8f7"/>
+      <stop offset="1" stop-color="#d9cbff"/>
+    </linearGradient>
+    <linearGradient id="cloud2" x2=".1" y2="1">
+      <stop stop-color="#fff7fd"/>
+      <stop offset=".42" stop-color="#e4d7ff"/>
+      <stop offset="1" stop-color="#c5b9fc"/>
+    </linearGradient>
+    <linearGradient id="honey" x2=".2" y2="1">
+      <stop stop-color="#fffadf"/><stop offset=".4" stop-color="#ffe098"/>
+      <stop offset=".68" stop-color="#ffc071"/><stop offset="1" stop-color="#ff9d85"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx=".35" cy=".24" r=".77">
+      <stop stop-color="#fff"/><stop offset=".5" stop-color="#fff8fc"/><stop offset="1" stop-color="#efaace"/>
+    </radialGradient>
+    <radialGradient id="berry" cx=".4" cy=".18" r=".85">
+      <stop stop-color="#fff1f9"/><stop offset=".55" stop-color="#ff9bcf"/><stop offset="1" stop-color="#ed6faa"/>
+    </radialGradient>
+    <g id="star">
+      <circle r="88" fill="url(#halo)"/>
+      <path d="M-8-43 Q0-58 8-43 L19-22 44-18 Q60-16 49-3 L31 15 34 39 Q36 55 21 48 L0 37 -21 48 Q-36 55-34 39 L-31 15 -49-3 Q-60-16-44-18 L-19-22Z" fill="url(#honey)" stroke="#fff9ef" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M-13-19 L-4-37 M-39-10 L-26-12" stroke="white" stroke-width="6" stroke-linecap="round" fill="none" opacity=".8"/>
+    </g>
+    <g id="heart">
+      <circle r="70" fill="url(#halo)"/>
+      <path d="M0-19 C-18-49-67-26-30 12 L-5 35 Q0 39 5 35 L30 12 C67-26 18-49 0-19Z" fill="url(#berry)" stroke="white" stroke-width="5"/>
+      <path d="M-29-9 Q-27-19-18-18" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="curtain">
+      <path d="M0 520 Q53 187 386 0H0Z" fill="url(#chiffon)"/>
+      <path d="M0 362 Q117 49 500-5H0Z" fill="url(#chiffon)"/>
+      <path d="M0 249 Q144 207 327-5 M0 302 Q135 270 403-5" fill="none" stroke="white" stroke-width="3" opacity=".68"/>
+      <path d="M0 278 Q139 250 372-5" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" stroke-dasharray=".1 26"/>
+    </g>
+    <circle id="bead" r="10" fill="url(#pearl)" stroke="#fff" stroke-width="2"/>
+    <g id="shine">
+      <circle r="64" fill="url(#halo)" opacity=".7"/>
+      <path d="M0-36 Q4-4 28 0 Q4 4 0 36 Q-4 4-28 0 Q-4-4 0-36" fill="white"/>
+    </g>
+    <g id="mist">
+      <path d="M-5 60 Q18-15 76 25 C92-33 195-27 192 47 Q245 31 254 71 Q280 63 313 98 L-5 98Z" fill="url(#cloud)"/>
+      <path d="M-5 76 Q40 52 64 66 Q96 30 134 76 Q161 49 194 82 L242 98H-5Z" fill="#fffbff" opacity=".62"/>
+    </g>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0H1080V1920H0Z"/>
+  <ellipse cx="535" cy="962" rx="558" ry="1190" fill="url(#light)"/>
+  <ellipse cx="540" cy="117" rx="440" ry="300" fill="url(#halo)" opacity=".75"/>
+
+  <!-- Scalloped voile and little hanging charms. -->
+  <use xlink:href="#curtain"/>
+  <use xlink:href="#curtain" transform="translate(1080 0) scale(-1 1)"/>
+  <g stroke="#fff" stroke-width="3" opacity=".95">
+    <path d="M96 0V380 M224 0V220 M974 0V416 M855 0V202"/>
+  </g>
+  <g>
+    <use xlink:href="#bead" x="96" y="215"/><use xlink:href="#bead" x="96" y="299"/>
+    <use xlink:href="#bead" x="224" y="154"/><use xlink:href="#bead" x="855" y="133"/>
+    <use xlink:href="#bead" x="974" y="265"/><use xlink:href="#bead" x="974" y="327"/>
+    <use xlink:href="#star" transform="translate(96 370) rotate(-12) scale(.93)"/>
+    <use xlink:href="#heart" transform="translate(224 210) rotate(9) scale(.8)"/>
+    <use xlink:href="#star" transform="translate(855 188) rotate(12) scale(.66)"/>
+    <use xlink:href="#heart" transform="translate(974 404) rotate(-9) scale(1.13)"/>
+  </g>
+
+  <!-- Empty lanes remain bright in the center. -->
+  <g opacity=".43" fill="white">
+    <circle cx="41" cy="600" r="75"/><circle cx="194" cy="518" r="14"/>
+    <circle cx="118" cy="917" r="20"/><circle cx="29" cy="1060" r="12"/>
+    <circle cx="1024" cy="840" r="40"/><circle cx="902" cy="658" r="13"/>
+    <circle cx="1007" cy="1186" r="64"/><circle cx="154" cy="1170" r="53"/>
+    <circle cx="924" cy="1065" r="9"/><circle cx="937" cy="1333" r="22"/>
+  </g>
+  <g opacity=".65">
+    <use xlink:href="#mist" transform="translate(-65 739) scale(.92)"/>
+    <use xlink:href="#mist" transform="translate(1183 548) scale(-1.03 1.03)"/>
+    <use xlink:href="#mist" transform="translate(1095 945) scale(-.53 .53)"/>
+    <use xlink:href="#mist" transform="translate(-34 1048) scale(.45)"/>
+  </g>
+  <g>
+    <use xlink:href="#shine" transform="translate(173 449) scale(.53)"/>
+    <use xlink:href="#shine" transform="translate(924 332) scale(.52)"/>
+    <use xlink:href="#shine" transform="translate(62 876) scale(.72)"/>
+    <use xlink:href="#shine" transform="translate(937 875) scale(.4)"/>
+    <use xlink:href="#shine" transform="translate(872 1213) scale(.68)"/>
+    <use xlink:href="#shine" transform="translate(189 1027) scale(.66)"/>
+  </g>
+  <ellipse cx="540" cy="1556" rx="670" ry="535" fill="url(#halo)" opacity=".68"/>
+  <!-- Cloud banks below the play field. -->
+  <path d="M-10 1210 Q108 1192 119 1340 Q206 1317 245 1437 Q361 1388 388 1520 Q465 1511 489 1576 Q570 1450 659 1501 Q704 1403 819 1430 Q830 1285 965 1326 Q1006 1250 1090 1260 V1930 H-10Z" fill="url(#cloud)" opacity=".72"/>
+  <path d="M-10 1423 Q93 1378 152 1519 Q248 1492 287 1585 Q377 1543 447 1620 Q539 1544 652 1608 Q696 1519 826 1556 Q832 1455 944 1468 Q998 1380 1090 1411 V1940 H-10Z" fill="url(#cloud2)" stroke="#fff" stroke-width="5" opacity=".85"/>
+  <path d="M-10 1534 Q92 1500 99 1614 Q188 1585 240 1670 Q345 1616 453 1718 Q580 1639 634 1713 Q737 1614 808 1649 Q861 1557 949 1601 Q972 1507 1090 1515 V1930 H-10Z" fill="url(#cloud)"/>
+  <path d="M-10 1700 Q132 1661 244 1816 Q436 1758 526 1865 Q720 1755 812 1798 Q887 1664 1090 1713 V1930 H-10Z" fill="url(#cloud2)"/>
+  <path d="M-10 1809 Q75 1776 138 1851 Q262 1822 316 1923 H-10Z M1090 1793 Q980 1796 928 1866 Q819 1821 746 1923 H1090Z" fill="url(#cloud)"/>
+  <use xlink:href="#shine" x="88" y="1526"/><use xlink:href="#shine" x="993" y="1460"/>
+  <use xlink:href="#shine" transform="translate(193 1871) scale(.7)"/>
+  <use xlink:href="#shine" transform="translate(1020 1828) scale(.57)"/>
+</svg>

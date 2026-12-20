@@ -8,11 +8,19 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <title>BlogPO · Catch Clothes</title>
-    <script type="module" crossorigin src="./assets/index-D6A6HJNd.js"></script>
+    <script type="module" crossorigin src="./assets/index-6SRlkHF5.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/phaser.esm-P1E8uaLi.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BA-p_a3K.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-B7DMTc1_.css">
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app"><div id="starting" role="status" style="position:absolute;inset:0;display:grid;place-items:center;background:#ffe6f3;color:#763158;font:bold 20px system-ui">Открываем игру…</div></div>
+    <script>
+      window.addEventListener('error', function (event) {
+        const panel = document.getElementById('starting');
+        if (panel && (event.error || event.target.tagName === 'SCRIPT')) {
+          panel.innerHTML = '<button onclick="location.reload()">Не удалось открыть игру. Повторить</button>';
+        }
+      }, true);
+    </script>
   </body>
 </html>
